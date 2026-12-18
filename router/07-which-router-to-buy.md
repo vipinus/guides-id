@@ -24,14 +24,14 @@ Dengan cara mana pun, firmware memperbarui komponennya sendiri tanpa perlu flash
 
 ## Empat router, disesuaikan dengan cara pakai Anda
 
-| Model | Jenis | Harga | Termasuk | Apa itu | Paling cocok untuk |
-|---|---|---|---|---|---|
-| **GL-MT3000** | Portabel | $250 | 2 tahun layanan Dasar | Wi‑Fi 6 dual-band dengan port 2.5G, sedikit lebih besar dari telapak tangan | Router utama untuk rumah tangga kecil (TV, streaming box, beberapa HP dan komputer), dan cukup kecil untuk masuk ransel |
-| GL-AXT1800 | Portabel | $300 | 2 tahun layanan Dasar | Wi‑Fi 6 dual-band, satu port WAN gigabit dan dua port LAN gigabit, kira-kira seukuran GL-MT3000 | Saat bepergian dan perlu menyambungkan dua perangkat sekaligus pakai kabel, misalnya laptop dan TV box, selain lewat Wi‑Fi |
-| GL-MT3600BE | Portabel | $350 | 2 tahun layanan Dasar | Wi‑Fi 7 dual-band dengan dua port 2.5G, kira-kira seukuran GL-MT3000 | HP dan laptop yang sudah mendukung Wi‑Fi 7, dan ingin nirkabel lebih cepat dalam perangkat yang masih bisa dibawa |
-| GL-MT6000 | Desktop | $400 | 2 tahun layanan Dasar | Dua port 2.5G plus empat port gigabit, antena eksternal, prosesor paling bertenaga | Rumah besar, banyak perangkat (selusin atau lebih), internet di atas 1 Gbps, 4K dan game konsol, atau kantor kecil. Diam di satu tempat sebagai satu-satunya router |
+| Model | Jenis | Harga | Apa itu | Paling cocok untuk |
+|---|---|---|---|---|
+| **GL-MT3000** | Portabel | $150 | Wi‑Fi 6 dual-band dengan port 2.5G, sedikit lebih besar dari telapak tangan | Router utama untuk rumah tangga kecil (TV, streaming box, beberapa HP dan komputer), dan cukup kecil untuk masuk ransel |
+| GL-AXT1800 | Portabel | $200 | Wi‑Fi 6 dual-band, satu port WAN gigabit dan dua port LAN gigabit, kira-kira seukuran GL-MT3000 | Saat bepergian dan perlu menyambungkan dua perangkat sekaligus pakai kabel, misalnya laptop dan TV box, selain lewat Wi‑Fi |
+| GL-MT3600BE | Portabel | $250 | Wi‑Fi 7 dual-band dengan dua port 2.5G, kira-kira seukuran GL-MT3000 | HP dan laptop yang sudah mendukung Wi‑Fi 7, dan ingin nirkabel lebih cepat dalam perangkat yang masih bisa dibawa |
+| GL-MT6000 | Desktop | $300 | Dua port 2.5G plus empat port gigabit, antena eksternal, prosesor paling bertenaga | Rumah besar, banyak perangkat (selusin atau lebih), internet di atas 1 Gbps, 4K dan game konsol, atau kantor kecil. Diam di satu tempat sebagai satu-satunya router |
 
-Bulan yang termasuk dihitung menurut paket Dasar; Standar mendapat 12 bulan, Pro 6 bulan, Elite 3 bulan, Perusahaan 1 bulan, dan Ultimate tidak mendapat bonus; nilainya sama. Gratis ongkos kirim ke seluruh dunia, biasanya 3–14 hari. Garansi enam bulan; router tidak bisa di-refund.
+Router tidak lagi termasuk masa layanan: router dibeli sekali, dan layanan dibayar terpisah sesuai paket Anda sendiri. Gratis ongkos kirim ke seluruh dunia, biasanya 3–14 hari. Garansi enam bulan; router tidak bisa di-refund.
 
 ### Pilihan cepat menurut situasi
 
@@ -46,7 +46,7 @@ Bulan yang termasuk dihitung menurut paket Dasar; Standar mendapat 12 bulan, Pro
 
 - **Satu unit, dua peran.** Cukup bertenaga untuk jadi router utama rumah tangga kecil, cukup kecil untuk dibawa bepergian. Di antara keempatnya, hanya ini yang bisa keduanya.
 - **Tidak cepat ketinggalan zaman.** Wi‑Fi 6 dan port 2.5G masih menyisakan ruang di atas kecepatan kebanyakan internet rumah.
-- **Harganya paling murah.** $250 dengan layanan paket Dasar 2 tahun, termurah dari keempatnya dan $50 lebih murah dari GL-AXT1800, tapi tetap dengan port 2.5G.
+- **Harganya paling murah.** $150, termurah dari keempatnya dan $50 lebih murah dari GL-AXT1800, tapi tetap dengan port 2.5G.
 - **Model ini yang paling kami kenal.** Unit uji kami sendiri model ini, firmware baru diperiksa di sini lebih dulu, dan [video tutorial flash](02-flash-firmware-yourself.md) memakainya. Kalau Anda menemui masalah, kami punya perangkat yang sama di meja untuk dibandingkan.
 
 Kapan tidak memilihnya: untuk unit portabel dengan dua port kabel, GL-AXT1800; untuk perangkat yang mendukung Wi‑Fi 7, GL-MT3600BE; untuk rumah besar, banyak perangkat, atau internet di atas 1 Gbps, langsung pilih GL-MT6000.

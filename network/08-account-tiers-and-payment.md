@@ -89,11 +89,10 @@ Di Tiongkok daratan, setelah Anda mengklik "Konfirmasi pembayaran", halaman lebi
 - Kredit juga bisa dipakai memperpanjang per bulan (dihitung 30 hari) atau per tahun (dihitung 365 hari), tetapi kredit tidak mendapat diskon.
 - Cocok untuk siapa: orang yang hanya memakainya belasan hari per bulan, atau yang hanya butuh beberapa hari sebelum kembali ke Tiongkok. Kalau Anda memakainya setiap hari, langganan bulanan lebih hemat; di paket Dasar, kalau pemakaian Anda lebih dari 14 hari sebulan, sebaiknya berlangganan bulanan.
 
-## Uji coba gratis, hadiah undangan, dan bonus pembelian router
+## Uji coba gratis dan hadiah undangan
 
 - Uji coba: klaim di beranda setelah mendaftar, tanpa kartu kredit; kode uji coba dikirim ke email Anda, lalu masukkan kode 6 digit itu untuk mengaktifkan; satu kali per akun, 30 menit, dan selama uji coba router tidak bisa dipakai.
 - Undangan: setelah teman mendaftar lewat link referral Anda dan menyelesaikan pembayaran pertamanya, Anda dan teman masing-masing mendapat 15 kredit yang langsung masuk ke saldo kredit, sama di semua paket dan tanpa batas jumlah orang. Paket Dasar memakai 1 kredit per hari, jadi 15 kredit kira-kira 15 hari dan bisa dipakai untuk memperpanjang per hari.
-- Layanan bawaan pembelian router (model yang memberi 2 tahun) dikonversi berbanding terbalik dengan kelipatan harga, jadi nilainya sama di paket mana pun: Dasar 2 tahun, Standar 12 bulan, Pro 6 bulan, Elite 3 bulan, Perusahaan 1 bulan, Ultimate tidak mendapat bonus.
 
 ## Setelah masa aktif habis
 
