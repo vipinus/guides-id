@@ -2,7 +2,7 @@
 
 > Versi situs web (lebih lengkap): https://www.leotun.com/id/guides/router?utm_source=github&utm_content=router-07
 
-Cara router menyelesaikan masalah "perangkatnya terlalu banyak, dan sebagian tidak bisa dipasangi klien": VPN diatur sekali di router, lalu TV, konsol game, speaker pintar, dan HP anggota keluarga yang sudah sepuh semuanya otomatis lewat router itu, tanpa memasang apa pun. Yang dibutuhkan hanya router yang bisa di-flash dan sepuluh menit untuk flash. **Keenam paket berbayar bisa memakai router, dan tiap paket bisa menautkan 1 sampai 6 router.**
+Cara router menyelesaikan masalah "perangkatnya terlalu banyak, dan sebagian tidak bisa dipasangi klien": VPN diatur sekali di router, lalu TV, konsol game, speaker pintar, dan HP anggota keluarga yang sudah sepuh semuanya otomatis lewat router itu, tanpa memasang apa pun. Yang dibutuhkan hanya router yang bisa di-flash dan sepuluh menit untuk flash. **Keempat paket berbayar bisa memakai router, dan tiap paket bisa menautkan 1 sampai 4 router.**
 
 ## Kapan perlu dan kapan tidak
 
@@ -61,11 +61,11 @@ Kapan tidak memilihnya: untuk unit portabel dengan dua port kabel, GL-AXT1800; u
 
 ## Tanya jawab
 
-**Apakah router dihitung satu perangkat?** Tiap router memakai satu jatah di akun (menurut paket: Dasar 2, Standar 4, Pro 8, Elite 16, Perusahaan 32, Ultimate 64 perangkat online bersamaan), dan perangkat di belakangnya tidak dihitung terpisah.
+**Apakah router dihitung satu perangkat?** Tiap router memakai satu jatah di akun (menurut paket: Pribadi 2, Keluarga 4, Perusahaan 8, Ultimate 16 perangkat online bersamaan), dan perangkat di belakangnya tidak dihitung terpisah.
 
 **Bisakah dipakai menonton video dari Tiongkok saat di luar negeri?** Bisa, pilih wilayah Tiongkok untuk jalurnya. Router memasukkan seluruh jaringan lokal ke VPN, dan IPv6 serta DNS perangkat tidak bisa keluar sendiri, jadi pesan "pembatasan hak cipta" lebih jarang muncul dibandingkan HP yang tersambung sendiri. Lihat [06](06-unlock-chinese-video-with-router.md).
 
 **Apakah firmware-nya punya pintu belakang?** Firmware dikompilasi dari OpenWrt, hanya ditambah komponen yang menyambung ke VPN dan aturan split routing; VPN hanya mencatat durasi koneksi dan total kuota untuk penagihan, dan tidak mencatat apa yang Anda kunjungi.
 
 ---
-Disusun oleh tim [LeoTun](https://www.leotun.com/id?utm_source=github&utm_content=router-07) · Ada pertanyaan? Lihat [halaman kontak](https://www.leotun.com/id/contact?utm_source=github&utm_content=router-07) (grup, email, dan dukungan semuanya ada di sana) · Daftar dan dapatkan uji coba gratis 30 menit; undang teman yang membayar dan Anda berdua masing-masing mendapat 15 kredit (sekitar 15 hari paket Dasar), promo yang terus berlaku
+Disusun oleh tim [LeoTun](https://www.leotun.com/id?utm_source=github&utm_content=router-07) · Ada pertanyaan? Lihat [halaman kontak](https://www.leotun.com/id/contact?utm_source=github&utm_content=router-07) (grup, email, dan dukungan semuanya ada di sana) · Daftar dan dapatkan uji coba gratis 30 menit; undang teman yang membayar dan Anda berdua masing-masing mendapat 15 kredit (sekitar 15 hari paket Pribadi), promo yang terus berlaku
